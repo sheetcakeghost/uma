@@ -1,0 +1,26 @@
+# Share only the generated Markdown collections and their image assets
+/*
+!/.gitignore
+!/images/
+!/quick_reference.md
+!/support_cards_collection.md
+!/trainees_collection.md
+!/veterans_collection.md
+
+# Keep generated game data and raw dumps out of the shared site
+**/game_data/
+cleaned_umas_umadump.json
+umadump_data.json
+*.html
+
+# Editor and Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+../../venv/
+venv_*/
+.env
+
+# IDE configuration
+.vscode/
+.idea/
