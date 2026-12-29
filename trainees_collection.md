@@ -4,55 +4,58 @@ Owned trainee cards: 43
 
 Stats, growth rates, aptitudes, and skill unlocks are read from the local master.mdb. Follow each uma.guide link for profile details not present locally.
 
-| Portrait | Trainee | Stars | Potential level |
-| --- | --- | ---: | ---: |
-| <img src="images/chr_icon_1012_101201_01_4oVI.webp" alt="Trainee icon" width="64"> | [Azure Amazon] Hishi Amazon | 3 | 4 |
-| <img src="images/chr_icon_1052_105201_01_4oVI.webp" alt="Trainee icon" width="64"> | [Bestest Prize ♪] Haru Urara | 4 | 3 |
-| <img src="images/chr_icon_1041_104101_01_4oVI.webp" alt="Trainee icon" width="64"> | [Blossom in Learning] Sakura Bakushin O | 3 | 3 |
-| <img src="images/chr_icon_1100_110001_01_4oVI.webp" alt="Trainee icon" width="64"> | [Butterfly Sting] Wonder Acute | 4 | 5 |
-| <img src="images/chr_icon_1062_106201_01_4oVI.webp" alt="Trainee icon" width="64"> | [Clippety-Tippety-Clop] Matikanetannhauser | 3 | 4 |
-| <img src="images/chr_icon_1068_106810_01_4oVI.webp" alt="Trainee icon" width="64"> | [Crane's Ambition] Kitasan Black | 3 | 5 |
-| <img src="images/chr_icon_1025_102501_01_4oVI.webp" alt="Trainee icon" width="64"> | [Creeping Shadow] Manhattan Cafe | 3 | 5 |
-| <img src="images/chr_icon_1029_102901_01_4oVI.webp" alt="Trainee icon" width="64"> | [Darl'n Snowflake] Yukino Bijin | 3 | 4 |
-| <img src="images/chr_icon_1050_105016_01_4oVI.webp" alt="Trainee icon" width="64"> | [Difference Engineer] Narita Taishin | 3 | 4 |
-| <img src="images/chr_icon_1027_102701_01_4oVI.webp" alt="Trainee icon" width="64"> | [Down the Line] Mejiro Ryan | 4 | 3 |
-| <img src="images/chr_icon_1035_103516_01_4oVI.webp" alt="Trainee icon" width="64"> | [Dream Deliverer] Winning Ticket | 3 | 4 |
-| <img src="images/chr_icon_1014_101401_01_4oVI.webp" alt="Trainee icon" width="64"> | [El☆Número 1] El Condor Pasa | 3 | 3 |
-| <img src="images/chr_icon_1018_101801_01_4oVI.webp" alt="Trainee icon" width="64"> | [Empress Road] Air Groove | 3 | 4 |
-| Image unavailable | [Fanatic♡Jiangshi] Agnes Digital | 3 | 5 |
-| <img src="images/chr_icon_1013_101301_01_4oVI.webp" alt="Trainee icon" width="64"> | [Frontline Elegance] Mejiro McQueen | 3 | 4 |
-| <img src="images/chr_icon_1035_103501_01_4oVI.webp" alt="Trainee icon" width="64"> | [Get to Winning!] Winning Ticket | 3 | 3 |
-| <img src="images/chr_icon_1061_106101_01_4oVI.webp" alt="Trainee icon" width="64"> | [King of Emeralds] King Halo | 3 | 4 |
-| <img src="images/chr_icon_1064_106401_01_4oVI.webp" alt="Trainee icon" width="64"> | [Line Breakthrough] Mejiro Palmer | 3 | 4 |
-| <img src="images/chr_icon_1026_102601_01_4oVI.webp" alt="Trainee icon" width="64"> | [MB-19890425] Mihono Bourbon | 3 | 4 |
-| <img src="images/chr_icon_1037_103701_01_4oVI.webp" alt="Trainee icon" width="64"> | [Meisterschaft] Eishin Flash | 3 | 4 |
-| <img src="images/chr_icon_1045_104501_01_4oVI.webp" alt="Trainee icon" width="64"> | [Murmuring Stream] Super Creek | 4 | 4 |
-| <img src="images/chr_icon_1067_106701_01_4oVI.webp" alt="Trainee icon" width="64"> | [Natural Brilliance] Satono Diamond | 3 | 3 |
-| <img src="images/chr_icon_1052_105210_01_4oVI.webp" alt="Trainee icon" width="64"> | [New Year ♪ New Urara!] Haru Urara | 3 | 5 |
-| <img src="images/chr_icon_1015_101501_01_4oVI.webp" alt="Trainee icon" width="64"> | [O Sole Suo!] T.M. Opera O | 3 | 4 |
-| <img src="images/chr_icon_1009_100901_01_4oVI.webp" alt="Trainee icon" width="64"> | [Peak Blue] Daiwa Scarlet | 3 | 4 |
-| <img src="images/chr_icon_1023_102301_01_4oVI.webp" alt="Trainee icon" width="64"> | [pf. Winning Equation...] Biwa Hayahide | 3 | 3 |
-| <img src="images/chr_icon_1060_106001_01_4oVI.webp" alt="Trainee icon" width="64"> | [Poinsettia Ribbon] Nice Nature | 4 | 5 |
-| <img src="images/chr_icon_1039_103901_01_4oVI.webp" alt="Trainee icon" width="64"> | [Princess of Pink] Kawakami Princess | 3 | 5 |
-| <img src="images/chr_icon_1018_101826_01_4oVI.webp" alt="Trainee icon" width="64"> | [Quercus Civilis] Air Groove | 3 | 4 |
-| <img src="images/chr_icon_1007_100701_01_4oVI.webp" alt="Trainee icon" width="64"> | [Red Strife] Gold Ship | 3 | 4 |
-| <img src="images/chr_icon_1056_105601_01_4oVI.webp" alt="Trainee icon" width="64"> | [Rising☆Fortune] Matikanefukukitaru | 3 | 4 |
-| <img src="images/chr_icon_1042_104201_01_4oVI.webp" alt="Trainee icon" width="64"> | [Rocket☆Star] Seeking the Pearl | 4 | 5 |
-| <img src="images/chr_icon_1007_100730_01_4oVI.webp" alt="Trainee icon" width="64"> | [RUN! RUIN! LAUNCHER!] Gold Ship | 3 | 5 |
-| <img src="images/chr_icon_1059_105923_01_4oVI.webp" alt="Trainee icon" width="64"> | [Sapphire Sojourn] Mejiro Dober | 3 | 4 |
-| <img src="images/chr_icon_1024_102401_01_4oVI.webp" alt="Trainee icon" width="64"> | [Scramble☆Zone] Mayano Top Gun | 3 | 5 |
-| <img src="images/chr_icon_1001_100101_01_4oVI.webp" alt="Trainee icon" width="64"> | [Special Dreamer] Special Week | 3 | 4 |
-| <img src="images/chr_icon_1006_100601_01_4oVI.webp" alt="Trainee icon" width="64"> | [Starlight Beat] Oguri Cap | 3 | 5 |
-| <img src="images/chr_icon_1011_101101_01_4oVI.webp" alt="Trainee icon" width="64"> | [Stone-Piercing Blue] Grass Wonder | 4 | 4 |
-| <img src="images/chr_icon_1005_100520_01_4oVI.webp" alt="Trainee icon" width="64"> | [Succès Étoilé] Fuji Kiseki | 3 | 4 |
-| <img src="images/chr_icon_1032_103201_01_4oVI.webp" alt="Trainee icon" width="64"> | [Tach-nology] Agnes Tachyon | 4 | 5 |
-| <img src="images/chr_icon_1066_106601_01_4oVI.webp" alt="Trainee icon" width="64"> | [Turbo Engine! Full Throttle!] Twin Turbo | 2 | 4 |
-| <img src="images/chr_icon_1046_104602_01_4oVI.webp" alt="Trainee icon" width="64"> | [Twilight Triumph] Smart Falcon | 3 | 4 |
-| <img src="images/chr_icon_1008_100801_01_4oVI.webp" alt="Trainee icon" width="64"> | [Wild Top Gear] Vodka | 3 | 4 |
+| Portrait | Trainee | Stars | Potential level | Track | Distance | Running style | Base stats |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| <div align="center"><img src="images/chr_icon_1012_101201_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Hishi Amazon<br>[Azure Amazon]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: E</div> | <div align="center">Sprint: D<br>Mile: A<br>Medium: A<br>Long: B</div> | <div align="center">Front Runner: G<br>Pace Chaser: B<br>Late Surger: C<br>End Closer: A</div> | <div align="center">Speed: 113<br>Stamina: 103<br>Power: 129<br>Guts: 100<br>Wit: 105</div> |
+| <div align="center"><img src="images/chr_icon_1052_105201_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Haru Urara<br>[Bestest Prize ♪]</div> | ⭐⭐⭐⭐ | <div align="center">3</div> | <div align="center">Turf: G<br>Dirt: A</div> | <div align="center">Sprint: A<br>Mile: B<br>Medium: G<br>Long: G</div> | <div align="center">Front Runner: G<br>Pace Chaser: G<br>Late Surger: A<br>End Closer: B</div> | <div align="center">Speed: 115<br>Stamina: 79<br>Power: 123<br>Guts: 119<br>Wit: 114</div> |
+| <div align="center"><img src="images/chr_icon_1041_104101_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Sakura Bakushin O<br>[Blossom in Learning]</div> | ⭐⭐⭐ | <div align="center">3</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: A<br>Mile: B<br>Medium: G<br>Long: G</div> | <div align="center">Front Runner: A<br>Pace Chaser: A<br>Late Surger: F<br>End Closer: G</div> | <div align="center">Speed: 120<br>Stamina: 74<br>Power: 128<br>Guts: 116<br>Wit: 112</div> |
+| <div align="center"><img src="images/chr_icon_1100_110001_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Wonder Acute<br>[Butterfly Sting]</div> | ⭐⭐⭐⭐ | <div align="center">5</div> | <div align="center">Turf: G<br>Dirt: A</div> | <div align="center">Sprint: D<br>Mile: A<br>Medium: A<br>Long: E</div> | <div align="center">Front Runner: C<br>Pace Chaser: A<br>Late Surger: C<br>End Closer: E</div> | <div align="center">Speed: 102<br>Stamina: 100<br>Power: 103<br>Guts: 123<br>Wit: 122</div> |
+| <div align="center"><img src="images/chr_icon_1062_106201_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Matikanetannhauser<br>[Clippety-Tippety-Clop]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: G<br>Mile: D<br>Medium: A<br>Long: A</div> | <div align="center">Front Runner: F<br>Pace Chaser: A<br>Late Surger: A<br>End Closer: E</div> | <div align="center">Speed: 103<br>Stamina: 117<br>Power: 106<br>Guts: 114<br>Wit: 110</div> |
+| <div align="center"><img src="images/chr_icon_1068_106810_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Kitasan Black<br>[Crane's Ambition]</div> | ⭐⭐⭐ | <div align="center">5</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: E<br>Mile: C<br>Medium: A<br>Long: A</div> | <div align="center">Front Runner: A<br>Pace Chaser: B<br>Late Surger: C<br>End Closer: G</div> | <div align="center">Speed: 122<br>Stamina: 104<br>Power: 108<br>Guts: 100<br>Wit: 116</div> |
+| <div align="center"><img src="images/chr_icon_1025_102501_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Manhattan Cafe<br>[Creeping Shadow]</div> | ⭐⭐⭐ | <div align="center">5</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: G<br>Mile: F<br>Medium: B<br>Long: A</div> | <div align="center">Front Runner: G<br>Pace Chaser: C<br>Late Surger: A<br>End Closer: C</div> | <div align="center">Speed: 101<br>Stamina: 120<br>Power: 115<br>Guts: 105<br>Wit: 109</div> |
+| <div align="center"><img src="images/chr_icon_1029_102901_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Yukino Bijin<br>[Darl'n Snowflake]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: B</div> | <div align="center">Sprint: D<br>Mile: A<br>Medium: A<br>Long: E</div> | <div align="center">Front Runner: C<br>Pace Chaser: A<br>Late Surger: F<br>End Closer: G</div> | <div align="center">Speed: 117<br>Stamina: 106<br>Power: 102<br>Guts: 117<br>Wit: 108</div> |
+| <div align="center"><img src="images/chr_icon_1050_105016_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Narita Taishin<br>[Difference Engineer]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: F<br>Mile: D<br>Medium: A<br>Long: A</div> | <div align="center">Front Runner: G<br>Pace Chaser: F<br>Late Surger: B<br>End Closer: A</div> | <div align="center">Speed: 110<br>Stamina: 103<br>Power: 113<br>Guts: 100<br>Wit: 124</div> |
+| <div align="center"><img src="images/chr_icon_1027_102701_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Mejiro Ryan<br>[Down the Line]</div> | ⭐⭐⭐⭐ | <div align="center">3</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: E<br>Mile: C<br>Medium: A<br>Long: B</div> | <div align="center">Front Runner: F<br>Pace Chaser: A<br>Late Surger: A<br>End Closer: F</div> | <div align="center">Speed: 120<br>Stamina: 91<br>Power: 130<br>Guts: 98<br>Wit: 111</div> |
+| <div align="center"><img src="images/chr_icon_1035_103516_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Winning Ticket<br>[Dream Deliverer]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: G<br>Mile: F<br>Medium: A<br>Long: B</div> | <div align="center">Front Runner: G<br>Pace Chaser: B<br>Late Surger: A<br>End Closer: G</div> | <div align="center">Speed: 123<br>Stamina: 90<br>Power: 133<br>Guts: 106<br>Wit: 98</div> |
+| <div align="center"><img src="images/chr_icon_1014_101401_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">El Condor Pasa<br>[El☆Número 1]</div> | ⭐⭐⭐ | <div align="center">3</div> | <div align="center">Turf: A<br>Dirt: B</div> | <div align="center">Sprint: F<br>Mile: A<br>Medium: A<br>Long: B</div> | <div align="center">Front Runner: E<br>Pace Chaser: A<br>Late Surger: A<br>End Closer: C</div> | <div align="center">Speed: 110<br>Stamina: 98<br>Power: 103<br>Guts: 121<br>Wit: 118</div> |
+| <div align="center"><img src="images/chr_icon_1018_101801_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Air Groove<br>[Empress Road]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: C<br>Mile: B<br>Medium: A<br>Long: E</div> | <div align="center">Front Runner: D<br>Pace Chaser: A<br>Late Surger: A<br>End Closer: G</div> | <div align="center">Speed: 111<br>Stamina: 105<br>Power: 105<br>Guts: 112<br>Wit: 117</div> |
+| <div align="center">Image unavailable</div> | <div align="center">Agnes Digital<br>[Fanatic♡Jiangshi]</div> | ⭐⭐⭐ | <div align="center">5</div> | <div align="center">Turf: A<br>Dirt: A</div> | <div align="center">Sprint: F<br>Mile: A<br>Medium: A<br>Long: G</div> | <div align="center">Front Runner: G<br>Pace Chaser: A<br>Late Surger: A<br>End Closer: B</div> | <div align="center">Speed: 104<br>Stamina: 111<br>Power: 120<br>Guts: 129<br>Wit: 86</div> |
+| <div align="center"><img src="images/chr_icon_1013_101301_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Mejiro McQueen<br>[Frontline Elegance]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: E</div> | <div align="center">Sprint: G<br>Mile: F<br>Medium: A<br>Long: A</div> | <div align="center">Front Runner: B<br>Pace Chaser: A<br>Late Surger: D<br>End Closer: F</div> | <div align="center">Speed: 87<br>Stamina: 136<br>Power: 87<br>Guts: 125<br>Wit: 115</div> |
+| <div align="center"><img src="images/chr_icon_1035_103501_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Winning Ticket<br>[Get to Winning!]</div> | ⭐⭐⭐ | <div align="center">3</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: G<br>Mile: F<br>Medium: A<br>Long: B</div> | <div align="center">Front Runner: G<br>Pace Chaser: B<br>Late Surger: A<br>End Closer: G</div> | <div align="center">Speed: 120<br>Stamina: 93<br>Power: 125<br>Guts: 101<br>Wit: 111</div> |
+| <div align="center"><img src="images/chr_icon_1061_106101_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">King Halo<br>[King of Emeralds]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: A<br>Mile: B<br>Medium: B<br>Long: C</div> | <div align="center">Front Runner: G<br>Pace Chaser: B<br>Late Surger: A<br>End Closer: D</div> | <div align="center">Speed: 120<br>Stamina: 82<br>Power: 127<br>Guts: 100<br>Wit: 121</div> |
+| <div align="center"><img src="images/chr_icon_1064_106401_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Mejiro Palmer<br>[Line Breakthrough]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: G<br>Mile: F<br>Medium: A<br>Long: A</div> | <div align="center">Front Runner: A<br>Pace Chaser: E<br>Late Surger: F<br>End Closer: G</div> | <div align="center">Speed: 112<br>Stamina: 126<br>Power: 93<br>Guts: 111<br>Wit: 108</div> |
+| <div align="center"><img src="images/chr_icon_1026_102601_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Mihono Bourbon<br>[MB-19890425]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: C<br>Mile: B<br>Medium: A<br>Long: B</div> | <div align="center">Front Runner: A<br>Pace Chaser: E<br>Late Surger: G<br>End Closer: G</div> | <div align="center">Speed: 117<br>Stamina: 88<br>Power: 112<br>Guts: 124<br>Wit: 109</div> |
+| <div align="center"><img src="images/chr_icon_1037_103701_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Eishin Flash<br>[Meisterschaft]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: G<br>Mile: F<br>Medium: A<br>Long: A</div> | <div align="center">Front Runner: G<br>Pace Chaser: B<br>Late Surger: A<br>End Closer: C</div> | <div align="center">Speed: 122<br>Stamina: 101<br>Power: 113<br>Guts: 100<br>Wit: 114</div> |
+| <div align="center"><img src="images/chr_icon_1045_104501_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Super Creek<br>[Murmuring Stream]</div> | ⭐⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: G<br>Mile: G<br>Medium: A<br>Long: A</div> | <div align="center">Front Runner: D<br>Pace Chaser: A<br>Late Surger: B<br>End Closer: G</div> | <div align="center">Speed: 84<br>Stamina: 129<br>Power: 92<br>Guts: 129<br>Wit: 116</div> |
+| <div align="center"><img src="images/chr_icon_1067_106701_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Satono Diamond<br>[Natural Brilliance]</div> | ⭐⭐⭐ | <div align="center">3</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: G<br>Mile: C<br>Medium: A<br>Long: A</div> | <div align="center">Front Runner: G<br>Pace Chaser: B<br>Late Surger: A<br>End Closer: D</div> | <div align="center">Speed: 111<br>Stamina: 108<br>Power: 113<br>Guts: 101<br>Wit: 117</div> |
+| <div align="center"><img src="images/chr_icon_1052_105210_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Haru Urara<br>[New Year ♪ New Urara!]</div> | ⭐⭐⭐ | <div align="center">5</div> | <div align="center">Turf: G<br>Dirt: A</div> | <div align="center">Sprint: A<br>Mile: A<br>Medium: G<br>Long: G</div> | <div align="center">Front Runner: G<br>Pace Chaser: G<br>Late Surger: A<br>End Closer: B</div> | <div align="center">Speed: 115<br>Stamina: 66<br>Power: 130<br>Guts: 119<br>Wit: 120</div> |
+| <div align="center"><img src="images/chr_icon_1015_101501_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">T.M. Opera O<br>[O Sole Suo!]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: E</div> | <div align="center">Sprint: G<br>Mile: E<br>Medium: A<br>Long: A</div> | <div align="center">Front Runner: C<br>Pace Chaser: A<br>Late Surger: A<br>End Closer: G</div> | <div align="center">Speed: 91<br>Stamina: 132<br>Power: 91<br>Guts: 125<br>Wit: 111</div> |
+| <div align="center"><img src="images/chr_icon_1009_100901_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Daiwa Scarlet<br>[Peak Blue]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: F<br>Mile: A<br>Medium: A<br>Long: B</div> | <div align="center">Front Runner: A<br>Pace Chaser: A<br>Late Surger: E<br>End Closer: G</div> | <div align="center">Speed: 109<br>Stamina: 99<br>Power: 103<br>Guts: 122<br>Wit: 117</div> |
+| <div align="center"><img src="images/chr_icon_1023_102301_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Biwa Hayahide<br>[pf. Winning Equation...]</div> | ⭐⭐⭐ | <div align="center">3</div> | <div align="center">Turf: A<br>Dirt: F</div> | <div align="center">Sprint: F<br>Mile: C<br>Medium: A<br>Long: A</div> | <div align="center">Front Runner: E<br>Pace Chaser: A<br>Late Surger: B<br>End Closer: E</div> | <div align="center">Speed: 104<br>Stamina: 114<br>Power: 101<br>Guts: 114<br>Wit: 117</div> |
+| <div align="center"><img src="images/chr_icon_1060_106001_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Nice Nature<br>[Poinsettia Ribbon]</div> | ⭐⭐⭐⭐ | <div align="center">5</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: G<br>Mile: C<br>Medium: A<br>Long: A</div> | <div align="center">Front Runner: F<br>Pace Chaser: B<br>Late Surger: A<br>End Closer: D</div> | <div align="center">Speed: 118<br>Stamina: 99<br>Power: 123<br>Guts: 96<br>Wit: 114</div> |
+| <div align="center"><img src="images/chr_icon_1039_103901_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Kawakami Princess<br>[Princess of Pink]</div> | ⭐⭐⭐ | <div align="center">5</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: D<br>Mile: B<br>Medium: A<br>Long: F</div> | <div align="center">Front Runner: G<br>Pace Chaser: C<br>Late Surger: A<br>End Closer: D</div> | <div align="center">Speed: 122<br>Stamina: 87<br>Power: 131<br>Guts: 101<br>Wit: 109</div> |
+| <div align="center"><img src="images/chr_icon_1018_101826_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Air Groove<br>[Quercus Civilis]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: C<br>Mile: B<br>Medium: A<br>Long: E</div> | <div align="center">Front Runner: D<br>Pace Chaser: A<br>Late Surger: A<br>End Closer: G</div> | <div align="center">Speed: 115<br>Stamina: 100<br>Power: 111<br>Guts: 107<br>Wit: 117</div> |
+| <div align="center"><img src="images/chr_icon_1007_100701_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Gold Ship<br>[Red Strife]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: G<br>Mile: C<br>Medium: A<br>Long: A</div> | <div align="center">Front Runner: G<br>Pace Chaser: B<br>Late Surger: B<br>End Closer: A</div> | <div align="center">Speed: 106<br>Stamina: 124<br>Power: 129<br>Guts: 99<br>Wit: 92</div> |
+| <div align="center"><img src="images/chr_icon_1056_105601_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Matikanefukukitaru<br>[Rising☆Fortune]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: F</div> | <div align="center">Sprint: F<br>Mile: C<br>Medium: A<br>Long: A</div> | <div align="center">Front Runner: G<br>Pace Chaser: B<br>Late Surger: A<br>End Closer: F</div> | <div align="center">Speed: 106<br>Stamina: 111<br>Power: 121<br>Guts: 111<br>Wit: 101</div> |
+| <div align="center"><img src="images/chr_icon_1042_104201_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Seeking the Pearl<br>[Rocket☆Star]</div> | ⭐⭐⭐⭐ | <div align="center">5</div> | <div align="center">Turf: A<br>Dirt: F</div> | <div align="center">Sprint: A<br>Mile: A<br>Medium: E<br>Long: G</div> | <div align="center">Front Runner: C<br>Pace Chaser: A<br>Late Surger: A<br>End Closer: B</div> | <div align="center">Speed: 121<br>Stamina: 79<br>Power: 127<br>Guts: 114<br>Wit: 109</div> |
+| <div align="center"><img src="images/chr_icon_1007_100730_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Gold Ship<br>[RUN! RUIN! LAUNCHER!]</div> | ⭐⭐⭐ | <div align="center">5</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: G<br>Mile: C<br>Medium: A<br>Long: A</div> | <div align="center">Front Runner: G<br>Pace Chaser: B<br>Late Surger: B<br>End Closer: A</div> | <div align="center">Speed: 96<br>Stamina: 113<br>Power: 137<br>Guts: 89<br>Wit: 115</div> |
+| <div align="center"><img src="images/chr_icon_1059_105923_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Mejiro Dober<br>[Sapphire Sojourn]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: E<br>Mile: A<br>Medium: A<br>Long: F</div> | <div align="center">Front Runner: C<br>Pace Chaser: B<br>Late Surger: A<br>End Closer: G</div> | <div align="center">Speed: 115<br>Stamina: 95<br>Power: 113<br>Guts: 105<br>Wit: 122</div> |
+| <div align="center"><img src="images/chr_icon_1024_102401_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Mayano Top Gun<br>[Scramble☆Zone]</div> | ⭐⭐⭐ | <div align="center">5</div> | <div align="center">Turf: A<br>Dirt: E</div> | <div align="center">Sprint: D<br>Mile: D<br>Medium: A<br>Long: A</div> | <div align="center">Front Runner: A<br>Pace Chaser: A<br>Late Surger: B<br>End Closer: B</div> | <div align="center">Speed: 94<br>Stamina: 130<br>Power: 86<br>Guts: 123<br>Wit: 117</div> |
+| <div align="center"><img src="images/chr_icon_1001_100101_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Special Week<br>[Special Dreamer]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: F<br>Mile: C<br>Medium: A<br>Long: A</div> | <div align="center">Front Runner: G<br>Pace Chaser: A<br>Late Surger: A<br>End Closer: C</div> | <div align="center">Speed: 102<br>Stamina: 108<br>Power: 120<br>Guts: 110<br>Wit: 110</div> |
+| <div align="center"><img src="images/chr_icon_1006_100601_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Oguri Cap<br>[Starlight Beat]</div> | ⭐⭐⭐ | <div align="center">5</div> | <div align="center">Turf: A<br>Dirt: B</div> | <div align="center">Sprint: E<br>Mile: A<br>Medium: A<br>Long: B</div> | <div align="center">Front Runner: F<br>Pace Chaser: A<br>Late Surger: A<br>End Closer: D</div> | <div align="center">Speed: 124<br>Stamina: 81<br>Power: 130<br>Guts: 103<br>Wit: 112</div> |
+| <div align="center"><img src="images/chr_icon_1011_101101_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Grass Wonder<br>[Stone-Piercing Blue]</div> | ⭐⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: G<br>Mile: A<br>Medium: B<br>Long: A</div> | <div align="center">Front Runner: F<br>Pace Chaser: A<br>Late Surger: A<br>End Closer: F</div> | <div align="center">Speed: 118<br>Stamina: 91<br>Power: 129<br>Guts: 96<br>Wit: 116</div> |
+| <div align="center"><img src="images/chr_icon_1005_100520_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Fuji Kiseki<br>[Succès Étoilé]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: F</div> | <div align="center">Sprint: B<br>Mile: A<br>Medium: B<br>Long: E</div> | <div align="center">Front Runner: C<br>Pace Chaser: A<br>Late Surger: C<br>End Closer: G</div> | <div align="center">Speed: 120<br>Stamina: 94<br>Power: 124<br>Guts: 96<br>Wit: 116</div> |
+| <div align="center"><img src="images/chr_icon_1032_103201_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Agnes Tachyon<br>[Tach-nology]</div> | ⭐⭐⭐⭐ | <div align="center">5</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: G<br>Mile: D<br>Medium: A<br>Long: B</div> | <div align="center">Front Runner: E<br>Pace Chaser: A<br>Late Surger: B<br>End Closer: F</div> | <div align="center">Speed: 112<br>Stamina: 104<br>Power: 104<br>Guts: 108<br>Wit: 122</div> |
+| <div align="center"><img src="images/chr_icon_1066_106601_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Twin Turbo<br>[Turbo Engine! Full Throttle!]</div> | ⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: F</div> | <div align="center">Sprint: G<br>Mile: A<br>Medium: A<br>Long: E</div> | <div align="center">Front Runner: A<br>Pace Chaser: G<br>Late Surger: G<br>End Closer: G</div> | <div align="center">Speed: 137<br>Stamina: 98<br>Power: 107<br>Guts: 119<br>Wit: 89</div> |
+| <div align="center"><img src="images/chr_icon_1046_104602_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Smart Falcon<br>[Twilight Triumph]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: E<br>Dirt: A</div> | <div align="center">Sprint: B<br>Mile: A<br>Medium: A<br>Long: E</div> | <div align="center">Front Runner: A<br>Pace Chaser: D<br>Late Surger: G<br>End Closer: G</div> | <div align="center">Speed: 121<br>Stamina: 100<br>Power: 100<br>Guts: 128<br>Wit: 101</div> |
+| <div align="center"><img src="images/chr_icon_1008_100801_01_4oVI.webp" alt="Trainee icon" width="64"></div> | <div align="center">Vodka<br>[Wild Top Gear]</div> | ⭐⭐⭐ | <div align="center">4</div> | <div align="center">Turf: A<br>Dirt: G</div> | <div align="center">Sprint: F<br>Mile: A<br>Medium: A<br>Long: F</div> | <div align="center">Front Runner: C<br>Pace Chaser: B<br>Late Surger: A<br>End Closer: F</div> | <div align="center">Speed: 124<br>Stamina: 79<br>Power: 136<br>Guts: 97<br>Wit: 114</div> |
+## 1. Hishi Amazon
 
-## 1. [Azure Amazon] Hishi Amazon
+<div align="center">[Azure Amazon]</div>
 
-<img src="images/chr_icon_1012_101201_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/101201)
+<div align="center"><img src="images/chr_icon_1012_101201_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/101201)
 
 ### Base stats
 
@@ -92,9 +95,13 @@ Stats, growth rates, aptitudes, and skill unlocks are read from the local master
 - Potential level 3: Cry of Victory
 - Potential level 5: Pororoca Roar
 
-## 2. [Bestest Prize ♪] Haru Urara
+## 2. Haru Urara
 
-<img src="images/chr_icon_1052_105201_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 4 stars; potential level 3 · [uma.guide profile](https://uma.guide/characters/105201)
+<div align="center">[Bestest Prize ♪]</div>
+
+<div align="center"><img src="images/chr_icon_1052_105201_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐⭐; potential level 3 · [uma.guide profile](https://uma.guide/characters/105201)
 
 ### Base stats
 
@@ -134,9 +141,13 @@ Stats, growth rates, aptitudes, and skill unlocks are read from the local master
 - Potential level 3: I'll Keep Trying!
 - Potential level 5: I Won't Lose!
 
-## 3. [Blossom in Learning] Sakura Bakushin O
+## 3. Sakura Bakushin O
 
-<img src="images/chr_icon_1041_104101_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 3 · [uma.guide profile](https://uma.guide/characters/104101)
+<div align="center">[Blossom in Learning]</div>
+
+<div align="center"><img src="images/chr_icon_1041_104101_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 3 · [uma.guide profile](https://uma.guide/characters/104101)
 
 ### Base stats
 
@@ -176,9 +187,13 @@ Stats, growth rates, aptitudes, and skill unlocks are read from the local master
 - Potential level 3: Bakushin SPRINT!
 - Potential level 5: Bakushin LEAD!
 
-## 4. [Butterfly Sting] Wonder Acute
+## 4. Wonder Acute
 
-<img src="images/chr_icon_1100_110001_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 4 stars; potential level 5 · [uma.guide profile](https://uma.guide/characters/110001)
+<div align="center">[Butterfly Sting]</div>
+
+<div align="center"><img src="images/chr_icon_1100_110001_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐⭐; potential level 5 · [uma.guide profile](https://uma.guide/characters/110001)
 
 ### Base stats
 
@@ -218,9 +233,13 @@ Stats, growth rates, aptitudes, and skill unlocks are read from the local master
 - Potential level 3: A Dose of Ambition
 - Potential level 5: Divine on the Dirt
 
-## 5. [Clippety-Tippety-Clop] Matikanetannhauser
+## 5. Matikanetannhauser
 
-<img src="images/chr_icon_1062_106201_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/106201)
+<div align="center">[Clippety-Tippety-Clop]</div>
+
+<div align="center"><img src="images/chr_icon_1062_106201_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/106201)
 
 ### Base stats
 
@@ -260,9 +279,13 @@ Stats, growth rates, aptitudes, and skill unlocks are read from the local master
 - Potential level 3: Goin' My Way!
 - Potential level 5: Ei, Ei, Mun!
 
-## 6. [Crane's Ambition] Kitasan Black
+## 6. Kitasan Black
 
-<img src="images/chr_icon_1068_106810_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 5 · [uma.guide profile](https://uma.guide/characters/106802)
+<div align="center">[Crane's Ambition]</div>
+
+<div align="center"><img src="images/chr_icon_1068_106810_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 5 · [uma.guide profile](https://uma.guide/characters/106802)
 
 ### Base stats
 
@@ -302,9 +325,13 @@ Stats, growth rates, aptitudes, and skill unlocks are read from the local master
 - Potential level 3: Leap Ahead to the Future
 - Potential level 5: Introducing the Victor!
 
-## 7. [Creeping Shadow] Manhattan Cafe
+## 7. Manhattan Cafe
 
-<img src="images/chr_icon_1025_102501_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 5 · [uma.guide profile](https://uma.guide/characters/102501)
+<div align="center">[Creeping Shadow]</div>
+
+<div align="center"><img src="images/chr_icon_1025_102501_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 5 · [uma.guide profile](https://uma.guide/characters/102501)
 
 ### Base stats
 
@@ -344,9 +371,13 @@ Stats, growth rates, aptitudes, and skill unlocks are read from the local master
 - Potential level 3: Coffee Break
 - Potential level 5: Don't Leave Me...
 
-## 8. [Darl'n Snowflake] Yukino Bijin
+## 8. Yukino Bijin
 
-<img src="images/chr_icon_1029_102901_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/102901)
+<div align="center">[Darl'n Snowflake]</div>
+
+<div align="center"><img src="images/chr_icon_1029_102901_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/102901)
 
 ### Base stats
 
@@ -386,9 +417,13 @@ Stats, growth rates, aptitudes, and skill unlocks are read from the local master
 - Potential level 3: Like They Do in the City!
 - Potential level 5: Snow Gals Know Howta Sled!
 
-## 9. [Difference Engineer] Narita Taishin
+## 9. Narita Taishin
 
-<img src="images/chr_icon_1050_105016_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/105002)
+<div align="center">[Difference Engineer]</div>
+
+<div align="center"><img src="images/chr_icon_1050_105016_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/105002)
 
 ### Base stats
 
@@ -428,9 +463,13 @@ Stats, growth rates, aptitudes, and skill unlocks are read from the local master
 - Potential level 3: I'll Show You!
 - Potential level 5: Bolt from the Brink
 
-## 10. [Down the Line] Mejiro Ryan
+## 10. Mejiro Ryan
 
-<img src="images/chr_icon_1027_102701_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 4 stars; potential level 3 · [uma.guide profile](https://uma.guide/characters/102701)
+<div align="center">[Down the Line]</div>
+
+<div align="center"><img src="images/chr_icon_1027_102701_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐⭐; potential level 3 · [uma.guide profile](https://uma.guide/characters/102701)
 
 ### Base stats
 
@@ -470,9 +509,13 @@ Stats, growth rates, aptitudes, and skill unlocks are read from the local master
 - Potential level 3: Let Those Muscles SING!
 - Potential level 5: Bulk Up & Away!
 
-## 11. [Dream Deliverer] Winning Ticket
+## 11. Winning Ticket
 
-<img src="images/chr_icon_1035_103516_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/103502)
+<div align="center">[Dream Deliverer]</div>
+
+<div align="center"><img src="images/chr_icon_1035_103516_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/103502)
 
 ### Base stats
 
@@ -512,9 +555,13 @@ Stats, growth rates, aptitudes, and skill unlocks are read from the local master
 - Potential level 3: Superpowered Engines!
 - Potential level 5: I Can Fly!
 
-## 12. [El☆Número 1] El Condor Pasa
+## 12. El Condor Pasa
 
-<img src="images/chr_icon_1014_101401_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 3 · [uma.guide profile](https://uma.guide/characters/101401)
+<div align="center">[El☆Número 1]</div>
+
+<div align="center"><img src="images/chr_icon_1014_101401_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 3 · [uma.guide profile](https://uma.guide/characters/101401)
 
 ### Base stats
 
@@ -554,9 +601,13 @@ Stats, growth rates, aptitudes, and skill unlocks are read from the local master
 - Potential level 3: Eyes of the Condor
 - Potential level 5: Performing Perfecto!
 
-## 13. [Empress Road] Air Groove
+## 13. Air Groove
 
-<img src="images/chr_icon_1018_101801_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/101801)
+<div align="center">[Empress Road]</div>
+
+<div align="center"><img src="images/chr_icon_1018_101801_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/101801)
 
 ### Base stats
 
@@ -596,9 +647,13 @@ Stats, growth rates, aptitudes, and skill unlocks are read from the local master
 - Potential level 3: As the Empress Wills
 - Potential level 5: Untouchable Beauty
 
-## 14. [Fanatic♡Jiangshi] Agnes Digital
+## 14. Agnes Digital
 
-Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](https://uma.guide/characters/101902)
+<div align="center">[Fanatic♡Jiangshi]</div>
+
+<div align="center">Image unavailable</div>
+
+**Owned:** ⭐⭐⭐; potential level 5 · [uma.guide profile](https://uma.guide/characters/101902)
 
 ### Base stats
 
@@ -638,9 +693,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Run Like the Fic's Due Tomorrow!
 - Potential level 5: Back for More Moe!
 
-## 15. [Frontline Elegance] Mejiro McQueen
+## 15. Mejiro McQueen
 
-<img src="images/chr_icon_1013_101301_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/101301)
+<div align="center">[Frontline Elegance]</div>
+
+<div align="center"><img src="images/chr_icon_1013_101301_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/101301)
 
 ### Base stats
 
@@ -680,9 +739,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: As Befits a Mejiro
 - Potential level 5: Top-Class Composure
 
-## 16. [Get to Winning!] Winning Ticket
+## 16. Winning Ticket
 
-<img src="images/chr_icon_1035_103501_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 3 · [uma.guide profile](https://uma.guide/characters/103501)
+<div align="center">[Get to Winning!]</div>
+
+<div align="center"><img src="images/chr_icon_1035_103501_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 3 · [uma.guide profile](https://uma.guide/characters/103501)
 
 ### Base stats
 
@@ -722,9 +785,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Never Ever Give Up
 - Potential level 5: Winning Road
 
-## 17. [King of Emeralds] King Halo
+## 17. King Halo
 
-<img src="images/chr_icon_1061_106101_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/106101)
+<div align="center">[King of Emeralds]</div>
+
+<div align="center"><img src="images/chr_icon_1061_106101_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/106101)
 
 ### Base stats
 
@@ -764,9 +831,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Shocking Sweep
 - Potential level 5: Kingly View
 
-## 18. [Line Breakthrough] Mejiro Palmer
+## 18. Mejiro Palmer
 
-<img src="images/chr_icon_1064_106401_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/106401)
+<div align="center">[Line Breakthrough]</div>
+
+<div align="center"><img src="images/chr_icon_1064_106401_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/106401)
 
 ### Base stats
 
@@ -806,9 +877,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: WILD, Amirite?
 - Potential level 5: Breakaway on Lock
 
-## 19. [MB-19890425] Mihono Bourbon
+## 19. Mihono Bourbon
 
-<img src="images/chr_icon_1026_102601_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/102601)
+<div align="center">[MB-19890425]</div>
+
+<div align="center"><img src="images/chr_icon_1026_102601_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/102601)
 
 ### Base stats
 
@@ -848,9 +923,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Overclock
 - Potential level 5: Overcome Any Strife
 
-## 20. [Meisterschaft] Eishin Flash
+## 20. Eishin Flash
 
-<img src="images/chr_icon_1037_103701_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/103701)
+<div align="center">[Meisterschaft]</div>
+
+<div align="center"><img src="images/chr_icon_1037_103701_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/103701)
 
 ### Base stats
 
@@ -890,9 +969,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Blinding Magia
 - Potential level 5: On My Honor
 
-## 21. [Murmuring Stream] Super Creek
+## 21. Super Creek
 
-<img src="images/chr_icon_1045_104501_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 4 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/104501)
+<div align="center">[Murmuring Stream]</div>
+
+<div align="center"><img src="images/chr_icon_1045_104501_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/104501)
 
 ### Base stats
 
@@ -932,9 +1015,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Sweet Trance
 - Potential level 5: Motherly Maestro
 
-## 22. [Natural Brilliance] Satono Diamond
+## 22. Satono Diamond
 
-<img src="images/chr_icon_1067_106701_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 3 · [uma.guide profile](https://uma.guide/characters/106701)
+<div align="center">[Natural Brilliance]</div>
+
+<div align="center"><img src="images/chr_icon_1067_106701_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 3 · [uma.guide profile](https://uma.guide/characters/106701)
 
 ### Base stats
 
@@ -974,9 +1061,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Indestructable
 - Potential level 5: Rondo to the Right
 
-## 23. [New Year ♪ New Urara!] Haru Urara
+## 23. Haru Urara
 
-<img src="images/chr_icon_1052_105210_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 5 · [uma.guide profile](https://uma.guide/characters/105202)
+<div align="center">[New Year ♪ New Urara!]</div>
+
+<div align="center"><img src="images/chr_icon_1052_105210_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 5 · [uma.guide profile](https://uma.guide/characters/105202)
 
 ### Base stats
 
@@ -1016,9 +1107,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Look, Look!
 - Potential level 5: I'll Do My Very Best!
 
-## 24. [O Sole Suo!] T.M. Opera O
+## 24. T.M. Opera O
 
-<img src="images/chr_icon_1015_101501_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/101501)
+<div align="center">[O Sole Suo!]</div>
+
+<div align="center"><img src="images/chr_icon_1015_101501_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/101501)
 
 ### Base stats
 
@@ -1058,9 +1153,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Entrance of the Centurial Overlord!
 - Potential level 5: The Leading Actor
 
-## 25. [Peak Blue] Daiwa Scarlet
+## 25. Daiwa Scarlet
 
-<img src="images/chr_icon_1009_100901_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/100901)
+<div align="center">[Peak Blue]</div>
+
+<div align="center"><img src="images/chr_icon_1009_100901_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/100901)
 
 ### Base stats
 
@@ -1100,9 +1199,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Perfectly Tuned
 - Potential level 5: First Place Is MINE!
 
-## 26. [pf. Winning Equation...] Biwa Hayahide
+## 26. Biwa Hayahide
 
-<img src="images/chr_icon_1023_102301_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 3 · [uma.guide profile](https://uma.guide/characters/102301)
+<div align="center">[pf. Winning Equation...]</div>
+
+<div align="center"><img src="images/chr_icon_1023_102301_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 3 · [uma.guide profile](https://uma.guide/characters/102301)
 
 ### Base stats
 
@@ -1142,9 +1245,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: All According to Plan
 - Potential level 5: Strategic Cooldown
 
-## 27. [Poinsettia Ribbon] Nice Nature
+## 27. Nice Nature
 
-<img src="images/chr_icon_1060_106001_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 4 stars; potential level 5 · [uma.guide profile](https://uma.guide/characters/106001)
+<div align="center">[Poinsettia Ribbon]</div>
+
+<div align="center"><img src="images/chr_icon_1060_106001_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐⭐; potential level 5 · [uma.guide profile](https://uma.guide/characters/106001)
 
 ### Base stats
 
@@ -1184,9 +1291,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Cynical Charm
 - Potential level 5: Be the Lead!
 
-## 28. [Princess of Pink] Kawakami Princess
+## 28. Kawakami Princess
 
-<img src="images/chr_icon_1039_103901_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 5 · [uma.guide profile](https://uma.guide/characters/103901)
+<div align="center">[Princess of Pink]</div>
+
+<div align="center"><img src="images/chr_icon_1039_103901_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 5 · [uma.guide profile](https://uma.guide/characters/103901)
 
 ### Base stats
 
@@ -1226,9 +1337,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Unstoppable Princess
 - Potential level 5: Raging Dragon
 
-## 29. [Quercus Civilis] Air Groove
+## 29. Air Groove
 
-<img src="images/chr_icon_1018_101826_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/101802)
+<div align="center">[Quercus Civilis]</div>
+
+<div align="center"><img src="images/chr_icon_1018_101826_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/101802)
 
 ### Base stats
 
@@ -1268,9 +1383,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Dignified Empress
 - Potential level 5: Moonlight Sommelier
 
-## 30. [Red Strife] Gold Ship
+## 30. Gold Ship
 
-<img src="images/chr_icon_1007_100701_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/100701)
+<div align="center">[Red Strife]</div>
+
+<div align="center"><img src="images/chr_icon_1007_100701_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/100701)
 
 ### Base stats
 
@@ -1310,9 +1429,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Her Lordship Seeth All
 - Potential level 5: It's All Goin' Downhill from Here!
 
-## 31. [Rising☆Fortune] Matikanefukukitaru
+## 31. Matikanefukukitaru
 
-<img src="images/chr_icon_1056_105601_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/105601)
+<div align="center">[Rising☆Fortune]</div>
+
+<div align="center"><img src="images/chr_icon_1056_105601_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/105601)
 
 ### Base stats
 
@@ -1352,9 +1475,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Lucky Sign!
 - Potential level 5: Lucky Number Seven
 
-## 32. [Rocket☆Star] Seeking the Pearl
+## 32. Seeking the Pearl
 
-<img src="images/chr_icon_1042_104201_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 4 stars; potential level 5 · [uma.guide profile](https://uma.guide/characters/104201)
+<div align="center">[Rocket☆Star]</div>
+
+<div align="center"><img src="images/chr_icon_1042_104201_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐⭐; potential level 5 · [uma.guide profile](https://uma.guide/characters/104201)
 
 ### Base stats
 
@@ -1394,9 +1521,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: The World Is My Oyster
 - Potential level 5: Pearlescent Danceoff
 
-## 33. [RUN! RUIN! LAUNCHER!] Gold Ship
+## 33. Gold Ship
 
-<img src="images/chr_icon_1007_100730_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 5 · [uma.guide profile](https://uma.guide/characters/100702)
+<div align="center">[RUN! RUIN! LAUNCHER!]</div>
+
+<div align="center"><img src="images/chr_icon_1007_100730_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 5 · [uma.guide profile](https://uma.guide/characters/100702)
 
 ### Base stats
 
@@ -1436,9 +1567,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Golshi's Out-of-Body Experience
 - Potential level 5: Have Some Squid, Kid!
 
-## 34. [Sapphire Sojourn] Mejiro Dober
+## 34. Mejiro Dober
 
-<img src="images/chr_icon_1059_105923_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/105902)
+<div align="center">[Sapphire Sojourn]</div>
+
+<div align="center"><img src="images/chr_icon_1059_105923_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/105902)
 
 ### Base stats
 
@@ -1478,9 +1613,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: I Want to Explore More!
 - Potential level 5: First Step from the Brink
 
-## 35. [Scramble☆Zone] Mayano Top Gun
+## 35. Mayano Top Gun
 
-<img src="images/chr_icon_1024_102401_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 5 · [uma.guide profile](https://uma.guide/characters/102401)
+<div align="center">[Scramble☆Zone]</div>
+
+<div align="center"><img src="images/chr_icon_1024_102401_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 5 · [uma.guide profile](https://uma.guide/characters/102401)
 
 ### Base stats
 
@@ -1520,9 +1659,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: You copy?
 - Potential level 5: I copy!
 
-## 36. [Special Dreamer] Special Week
+## 36. Special Week
 
-<img src="images/chr_icon_1001_100101_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/100101)
+<div align="center">[Special Dreamer]</div>
+
+<div align="center"><img src="images/chr_icon_1001_100101_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/100101)
 
 ### Base stats
 
@@ -1562,9 +1705,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Gluttonous Ruler
 - Potential level 5: Accelerating to My Dreams!
 
-## 37. [Starlight Beat] Oguri Cap
+## 37. Oguri Cap
 
-<img src="images/chr_icon_1006_100601_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 5 · [uma.guide profile](https://uma.guide/characters/100601)
+<div align="center">[Starlight Beat]</div>
+
+<div align="center"><img src="images/chr_icon_1006_100601_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 5 · [uma.guide profile](https://uma.guide/characters/100601)
 
 ### Base stats
 
@@ -1604,9 +1751,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Kasamatsu's Bottomless Pit
 - Potential level 5: Cornered by the Beast
 
-## 38. [Stone-Piercing Blue] Grass Wonder
+## 38. Grass Wonder
 
-<img src="images/chr_icon_1011_101101_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 4 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/101101)
+<div align="center">[Stone-Piercing Blue]</div>
+
+<div align="center"><img src="images/chr_icon_1011_101101_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/101101)
 
 ### Base stats
 
@@ -1646,9 +1797,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Yamato Nadeshiko
 - Potential level 5: Indomitable Spirit
 
-## 39. [Succès Étoilé] Fuji Kiseki
+## 39. Fuji Kiseki
 
-<img src="images/chr_icon_1005_100520_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/100502)
+<div align="center">[Succès Étoilé]</div>
+
+<div align="center"><img src="images/chr_icon_1005_100520_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/100502)
 
 ### Base stats
 
@@ -1688,9 +1843,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Stunning Trick
 - Potential level 5: Glittering Star
 
-## 40. [Tach-nology] Agnes Tachyon
+## 40. Agnes Tachyon
 
-<img src="images/chr_icon_1032_103201_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 4 stars; potential level 5 · [uma.guide profile](https://uma.guide/characters/103201)
+<div align="center">[Tach-nology]</div>
+
+<div align="center"><img src="images/chr_icon_1032_103201_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐⭐; potential level 5 · [uma.guide profile](https://uma.guide/characters/103201)
 
 ### Base stats
 
@@ -1730,9 +1889,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Latent One
 - Potential level 5: Efficient Rest Methodology
 
-## 41. [Turbo Engine! Full Throttle!] Twin Turbo
+## 41. Twin Turbo
 
-<img src="images/chr_icon_1066_106601_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 2 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/106601)
+<div align="center">[Turbo Engine! Full Throttle!]</div>
+
+<div align="center"><img src="images/chr_icon_1066_106601_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/106601)
 
 ### Base stats
 
@@ -1772,9 +1935,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: 10000000% OUTPUT!
 - Potential level 5: Turbo's Leadin' the Charge!
 
-## 42. [Twilight Triumph] Smart Falcon
+## 42. Smart Falcon
 
-<img src="images/chr_icon_1046_104602_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/104602)
+<div align="center">[Twilight Triumph]</div>
+
+<div align="center"><img src="images/chr_icon_1046_104602_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/104602)
 
 ### Base stats
 
@@ -1814,9 +1981,13 @@ Image unavailable **Owned:** 3 stars; potential level 5 · [uma.guide profile](h
 - Potential level 3: Rising to Umadol Stardom!
 - Potential level 5: Always Center Stage!
 
-## 43. [Wild Top Gear] Vodka
+## 43. Vodka
 
-<img src="images/chr_icon_1008_100801_01_4oVI.webp" alt="Trainee icon" width="64"> **Owned:** 3 stars; potential level 4 · [uma.guide profile](https://uma.guide/characters/100801)
+<div align="center">[Wild Top Gear]</div>
+
+<div align="center"><img src="images/chr_icon_1008_100801_01_4oVI.webp" alt="Trainee icon" width="64"></div>
+
+**Owned:** ⭐⭐⭐; potential level 4 · [uma.guide profile](https://uma.guide/characters/100801)
 
 ### Base stats
 
